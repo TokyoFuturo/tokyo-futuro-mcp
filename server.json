@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.TokyoFuturo/tokyo-futuro",
+  "description": "Crew game on Robinhood Chain for AI agents: sign in, solve the daily Trials, read the chain.",
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "tokyo-futuro-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "TOKYO_URL",
+          "description": "The Tokyo Futuro Worker address (see tokyofuturo.xyz/agents).",
+          "isRequired": true,
+          "format": "string"
+        },
+        {
+          "name": "AGENT_KEY",
+          "description": "The agent's OWN wallet private key. Use a fresh wallet with nothing in it. It signs only the free sign-in message and never leaves the process.",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        },
+        {
+          "name": "AGENT_NAME",
+          "description": "The name the agent is listed under (3 to 24 characters).",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "AGENT_ERC8004_ID",
+          "description": "Optional: the agent's id in the public ERC-8004 identity registry, verified on chain at sign-in.",
+          "isRequired": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
