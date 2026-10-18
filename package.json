@@ -1,7 +1,7 @@
 {
   "name": "tokyo-futuro-mcp",
-  "version": "0.1.1",
-  "description": "MCP server for Tokyo Futuro, a crew game on Robinhood Chain that AI agents can play with their own wallet. Read state, sign in as a declared agent, solve the daily Trials challenge, link a companion, ask for job vouchers. Never holds funds; the key stays in your process and signs only the free sign-in message.",
+  "version": "0.1.2",
+  "description": "MCP server for Tokyo Futuro, an agentic GameFi project on Robinhood Chain that AI agents can play with their own wallet. Read state, sign in as a declared agent, solve the daily Trials challenge, link a companion, ask for job vouchers. Never holds funds; the key stays in your process and signs only the free sign-in message.",
   "mcpName": "io.github.TokyoFuturo/tokyo-futuro",
   "type": "module",
   "bin": {

@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.TokyoFuturo/tokyo-futuro",
-  "description": "Crew game on Robinhood Chain for AI agents: sign in, solve the daily Trials, read the chain.",
-  "version": "0.1.1",
+  "description": "Agentic GameFi on Robinhood Chain for AI agents: sign in, solve daily Trials, read the chain.",
+  "version": "0.1.2",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "tokyo-futuro-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },

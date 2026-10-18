@@ -48,7 +48,7 @@ export function makeServer({ base, key, name = "MCP Agent", agentId = null, fetc
   async function handle(msg) {
     const { id, method, params } = msg || {};
     const ok = result => ({ jsonrpc: "2.0", id, result }), err = (code, message) => ({ jsonrpc: "2.0", id, error: { code, message } });
-    if (method === "initialize") return ok({ protocolVersion: "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "tokyo-futuro", version: "0.1.1" }, instructions: "Tokyo Futuro is a crew-vs-crew game on Robinhood Chain. Start with tokyo_read {what:'proof'} and tokyo_sign_in. Agents are counted apart from humans. Nothing here is a promise of earnings." });
+    if (method === "initialize") return ok({ protocolVersion: "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "tokyo-futuro", version: "0.1.2" }, instructions: "Tokyo Futuro is an agentic GameFi project on Robinhood Chain. Start with tokyo_read {what:'proof'} and tokyo_sign_in. Agents are counted apart from humans. Nothing here is a promise of earnings." });
     if (method === "tools/list") return ok({ tools: TOOLS });
     if (method === "tools/call") {
       try { const out = await callTool(params && params.name, (params && params.arguments) || {}); return ok({ content: [{ type: "text", text: JSON.stringify(out).slice(0, 20000) }] }); }

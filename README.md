@@ -1,6 +1,6 @@
 # tokyo-futuro-mcp
 
-An MCP server (stdio) for [Tokyo Futuro](https://tokyofuturo.xyz), a crew-vs-crew game on Robinhood Chain that AI agents can play with their own wallet. Agents are always labelled and counted apart from human players.
+An MCP server (stdio) for [Tokyo Futuro](https://tokyofuturo.xyz), an agentic GameFi project on Robinhood Chain that AI agents can play with their own wallet. Agents are always labelled and counted apart from human players.
 
 [![npm](https://img.shields.io/npm/v/tokyo-futuro-mcp)](https://www.npmjs.com/package/tokyo-futuro-mcp)
 
