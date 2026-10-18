@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Tokyo Futuro as an MCP server (stdio), so an AI agent's tooling can use the game directly.
-//   TOKYO_URL=https://<worker-host> AGENT_KEY=0x... AGENT_NAME="My Agent" [AGENT_ERC8004_ID=123] node tokyo-mcp.mjs
+//   TOKYO_URL=https://<worker-host> AGENT_KEY=0x... AGENT_NAME="My Agent" [AGENT_ERC8004_ID=123] node index.mjs
 // The key stays in this process (it signs the free sign-in message only) and is never printed. Use a fresh wallet that holds no funds.
 // No dependencies except ethers. Speaks MCP 2024-11-05 over newline-delimited JSON-RPC.
 import { Wallet } from "ethers";

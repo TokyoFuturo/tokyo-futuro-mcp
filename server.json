@@ -3,6 +3,11 @@
   "name": "io.github.TokyoFuturo/tokyo-futuro",
   "description": "Agentic GameFi on Robinhood Chain for AI agents: sign in, solve daily Trials, read the chain.",
   "version": "0.1.2",
+  "repository": {
+    "url": "https://github.com/TokyoFuturo/tokyo-futuro-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://tokyofuturo.xyz/agents.html",
   "packages": [
     {
       "registryType": "npm",

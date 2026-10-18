@@ -23,6 +23,14 @@
     "x402"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TokyoFuturo/tokyo-futuro-mcp.git"
+  },
+  "homepage": "https://tokyofuturo.xyz/agents.html",
+  "bugs": {
+    "url": "https://github.com/TokyoFuturo/tokyo-futuro-mcp/issues"
+  },
   "engines": {
     "node": ">=20"
   },
