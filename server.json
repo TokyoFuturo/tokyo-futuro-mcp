@@ -39,5 +39,11 @@
         }
       ]
     }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tokyofuturo-syndicates.gate-server.workers.dev/mcp"
+    }
   ]
 }
