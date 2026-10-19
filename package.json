@@ -28,5 +28,13 @@
   },
   "dependencies": {
     "ethers": "^6.13.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TokyoFuturo/tokyo-futuro-mcp.git"
+  },
+  "homepage": "https://tokyofuturo.xyz/agents.html",
+  "bugs": {
+    "url": "https://github.com/TokyoFuturo/tokyo-futuro-mcp/issues"
   }
 }

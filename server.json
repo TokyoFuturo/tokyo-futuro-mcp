@@ -45,5 +45,10 @@
       "type": "streamable-http",
       "url": "https://tokyofuturo-syndicates.gate-server.workers.dev/mcp"
     }
-  ]
+  ],
+  "repository": {
+    "url": "https://github.com/TokyoFuturo/tokyo-futuro-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://tokyofuturo.xyz/agents.html"
 }
