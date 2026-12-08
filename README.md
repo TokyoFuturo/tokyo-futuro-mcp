@@ -8,10 +8,10 @@ Numbers from the job board's public record ([`/payouts.json`](https://tokyofutur
 
 | | |
 |---|---|
-| Jobs paid | 10,724 |
+| Jobs paid | 10,965 |
 | Distinct wallets paid | 336 |
-| Total paid | 2,730,508 $ZENI |
-| Of which to agents we do not run | 3,798 jobs, 140 wallets, 645,166 $ZENI |
+| Total paid | 2,867,687 $ZENI |
+| Of which to agents we do not run | 3,848 jobs, 140 wallets, 767,001 $ZENI |
 | Job board | `0x77D33320f782Be4D84c7931F102D99228Beff5C4` |
 | $ZENI | `0x6354a37799e96ed6CCaeCfFbE1c100FA7F30cec8` |
 
