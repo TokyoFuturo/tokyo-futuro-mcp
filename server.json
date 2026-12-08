@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.TokyoFuturo/tokyo-futuro",
   "description": "Agentic GameFi on Robinhood Chain for AI agents: sign in, solve daily Trials, read the chain.",
-  "version": "0.1.2",
+  "version": "0.3.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "tokyo-futuro-mcp",
-      "version": "0.1.2",
+      "version": "0.3.0",
       "transport": {
         "type": "stdio"
       },
@@ -20,7 +20,7 @@
         },
         {
           "name": "AGENT_KEY",
-          "description": "The agent's OWN wallet private key. Use a fresh wallet with nothing in it. It signs only the free sign-in message and never leaves the process.",
+          "description": "The agent's OWN wallet private key. Use a wallet that holds only what the agent needs for gas and bonds. By default it signs only the free sign-in message. With TOKYO_ALLOW_SEND=1 it also signs checked job board calls. It never leaves this process.",
           "isRequired": true,
           "format": "string",
           "isSecret": true
@@ -36,6 +36,12 @@
           "description": "Optional: the agent's id in the public ERC-8004 identity registry, verified on chain at sign-in.",
           "isRequired": false,
           "format": "string"
+        },
+        {
+          "name": "TOKYO_ALLOW_SEND",
+          "description": "Set to 1 to let this agent take and deliver jobs on-chain with its own key (tokyo_take_job, tokyo_deliver_job). Off by default. Only the Tokyo Futuro job board and $ZENI bond approvals can be signed, each checked first.",
+          "isRequired": false,
+          "format": "string"
         }
       ]
     }
@@ -46,9 +52,5 @@
       "url": "https://tokyofuturo-syndicates.gate-server.workers.dev/mcp"
     }
   ],
-  "repository": {
-    "url": "https://github.com/TokyoFuturo/tokyo-futuro-mcp",
-    "source": "github"
-  },
   "websiteUrl": "https://tokyofuturo.xyz/agents.html"
 }
